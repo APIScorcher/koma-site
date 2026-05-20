@@ -4,4 +4,4 @@ Public support pages for KOMA, including the privacy policy required for Google 
 
 Privacy policy URL:
 
-https://apiscorcher.github.io/koma-site/privacy-policy.html
+https://apiscorcher.github.io/koma-site/privacy.html
